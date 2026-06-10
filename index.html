@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body{
+            background-color:#f8e8e8;
+            font-family: Arial, sans-serif;
+        }
+
+        h1{
+            text-align:center;
+            color:black;
+        }
+
+        table{
+            margin:auto;
+        }
+
+        td{
+            padding:8px;
+            vertical-align:top;
+        }
+
+        input[type=text],
+        input[type=password],
+        input[type=email]{
+            padding:5px;
+        }
+
+        textarea{
+            resize:none;
+        }
+
+        .btn{
+            padding:8px 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form>
+
+<table>
+
+<tr>
+    <td>Roll No :</td>
+    <td><input type="text" size="40"></td>
+</tr>
+
+<tr>
+    <td>Student Name :</td>
+    <td>
+        <input type="text" placeholder="First Name">
+        -
+        <input type="text" placeholder="Last Name">
+    </td>
+</tr>
+
+<tr>
+    <td>Father's Name :</td>
+    <td><input type="text" size="40"></td>
+</tr>
+
+<tr>
+    <td>Date of Birth :</td>
+    <td>
+        <input type="text" placeholder="Day" size="4">
+        -
+        <input type="text" placeholder="Month" size="6">
+        -
+        <input type="text" placeholder="Year" size="8">
+        (DD-MM-YYYY)
+    </td>
+</tr>
+
+<tr>
+    <td>Mobile No :</td>
+    <td>
+        <input type="text" value="+91" size="4">
+        -
+        <input type="text" size="30">
+    </td>
+</tr>
+
+<tr>
+    <td>Email Id :</td>
+    <td><input type="email" size="40"></td>
+</tr>
+
+<tr>
+    <td>Password :</td>
+    <td><input type="password" size="40"></td>
+</tr>
+
+<tr>
+    <td>Gender :</td>
+    <td>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+    </td>
+</tr>
+
+<tr>
+    <td>Department :</td>
+    <td>
+        <input type="checkbox"> CSE
+        <input type="checkbox"> IT
+        <input type="checkbox"> ECE
+        <input type="checkbox"> Civil
+    </td>
+</tr>
+
+<tr>
+    <td>Course :</td>
+    <td>
+        <select>
+            <option>--------- Select Current Course ---------</option>
+            <option>B.E</option>
+            <option>B.Tech</option>
+            <option>M.E</option>
+            <option>M.Tech</option>
+        </select>
+    </td>
+</tr>
+
+<tr>
+    <td>Student Photo :</td>
+    <td><input type="file"></td>
+</tr>
+
+<tr>
+    <td>City :</td>
+    <td><input type="text" size="40"></td>
+</tr>
+
+<tr>
+    <td>Address :</td>
+    <td>
+        <textarea rows="5" cols="40"></textarea>
+    </td>
+</tr>
+
+<tr>
+    <td></td>
+    <td>
+        <input type="submit" value="Register" class="btn">
+    </td>
+</tr>
+
+</table>
+
+</form>
+
+</body>
+</html>
